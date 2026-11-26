@@ -92,3 +92,16 @@ The look now follows anthropic.com, with values measured off the live site. Trie
 - New `.band`: a dark surface with ivory words, for a featured item and the footer. Buttons inside it are ivory.
 - BRAND.md: clay is now only the active nav item and an app's mark; slate is the colour of emphasis; new layout patterns (underlined section tabs, a featured band, a dark footer, an ivory phone tab bar).
 - For apps: anything that relied on clay for the main action is now slate; a `.seg` no longer has inner padding or gaps; remove serif classes from headings; check dialogs and forms after updating.
+
+## 2.1.0 (2026-11-26)
+
+Rules and styles that began as exceptions in Hub and apply to every app.
+
+- Touch screens: where the pointer is a finger (`pointer: coarse`), `.chip`, `.seg-item`, `.btn`, `.btn-sm`, `.input` and `.menu-item` are 40px tall and `.iconbtn` 40px square. A tablet gets the computer layout, so this is what makes it usable by hand. A mouse sees no change. Rule: an app makes its own navigation 44px on touch.
+- Keyboard focus ring (2px slate outline) and reduced motion now come from `brand.css`. Apps that carried their own copy can delete it.
+- Rule changed: a tooltip only where it is needed. An icon everyone knows (cross, pencil, bin, plus, arrow, send) has an `aria-label` and no tooltip. This replaces "every icon control has a tooltip".
+- Rule added: help guides. A guide is the one page of prose; each section is a task in the reader's words with its steps, not a list of the app's rules; real screenshots from the device staff use, with no real names in them.
+- Rule added: one line under a form may say what happens after it is sent.
+- New `assets/`: the paper-chain mark (`mark.svg`), the app icon (`favicon.png`) and the loading animation (`loading.gif`), with a new section in BRAND.md, "The mark", on where each goes. They were Hub's alone until now.
+- Rule added: on a calendar or board of many people, each person gets a stable pastel from a fixed list.
+- For apps: copy the three asset files into the app; replace any other logo, icon or loading skeleton with them.
