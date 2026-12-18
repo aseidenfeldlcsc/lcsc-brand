@@ -105,3 +105,7 @@ Rules and styles that began as exceptions in Hub and apply to every app.
 - New `assets/`: the paper-chain mark (`mark.svg`), the app icon (`favicon.png`) and the loading animation (`loading.gif`), with a new section in BRAND.md, "The mark", on where each goes. They were Hub's alone until now.
 - Rule added: on a calendar or board of many people, each person gets a stable pastel from a fixed list.
 - For apps: copy the three asset files into the app; replace any other logo, icon or loading skeleton with them.
+
+## 2.1.1 (2026-12-18)
+
+- `.chip` that is off was too faint to see on the page: a `zinc-50` fill with a `zinc-100` border. It now follows the rules already written here, the same as `.btn`: a `zinc-100` fill, a `zinc-200` border and `zinc-800` words, one step darker on hover. `.chip-on` is unchanged.
